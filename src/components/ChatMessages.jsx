@@ -1,7 +1,7 @@
 import React from "react";
 import { useRef, useEffect } from "react";
 import { ChatMessage } from "./ChatMessage";
-import "./chatmessages.css";
+import "./chatMessages.css";
 const ChatMessages = ({ chatMessages }) => {
   const chatMessagesRef = useRef(null);
   useEffect(() => {
